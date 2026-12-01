@@ -12,6 +12,7 @@
   "appearance": {
     "theme": "system",
     "animations": true,
+    "iconStyle": "system",
     "interfaceSize": "large",
     "compactMode": false,
     "compactBarCommands": [
@@ -279,6 +280,8 @@
     "webSearch": false,
     "choices": true,
     "expandsReasoning": false,
+    "usageMenuBar": false,
+    "usageAlerts": true,
     "systemPrompt": "",
     "systemPromptEnabled": true,
     "retentionDays": "forever",
@@ -308,6 +311,7 @@
     "scopes": [
       "~"
     ],
+    "includesHiddenFiles": false,
     "ignorePatterns": [],
     "removedDefaultPatterns": [],
     "showInLauncher": false,
@@ -334,7 +338,7 @@
     "commands": {}
   },
   "navigation": {
-    "enabled": false,
+    "enabled": true,
     "menuSearchShowsAppleMenu": false,
     "menuSearchDisabledApps": [],
     "commands": {}
