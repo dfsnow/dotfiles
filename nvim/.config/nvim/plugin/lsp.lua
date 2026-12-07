@@ -25,7 +25,8 @@ local servers = {
   "rust_analyzer",
   "terraformls",
   "ts_ls",
-  "yamlls"
+  "yamlls",
+  "zizmor"
 }
 
 -- Linters for plugin/lint.lua, by Mason package name
