@@ -25,6 +25,9 @@
         "json": false,
         "jsonc": false
     },
+    "dbt.formatOnSave": true,
+    "dbt.lintFixOnSave": true,
+    "dbt.lsp.linter.enabled": true,
     "extensions.experimental.affinity": {
         "asvetliakov.vscode-neovim": 1
     },
@@ -88,10 +91,6 @@
     "security.workspace.trust.startupPrompt": "always",
     "snowflake.connectionsConfigFile": "~/.snowflake/connections.toml",
     "snowflake.queryResults.maxRows": 1000,
-    "sqlfluff.dialect": "snowflake",
-    "sqlfluff.executablePath": "${workspaceFolder}/.venv/bin/sqlfluff",
-    "sqlfluff.experimental.format.executeInTerminal": true,
-    "sqlfluff.linter.run": "onSave",
     "telemetry.editStats.enabled": false,
     "telemetry.feedback.enabled": false,
     "terminal.integrated.defaultProfile.osx": "bash",
@@ -172,10 +171,6 @@
     "[r]": {
         "editor.formatOnSave": false,
         "editor.defaultFormatter": "Posit.air-vscode"
-    },
-    "[sql]": {
-        "editor.formatOnSave": true,
-        "editor.defaultFormatter": "sqlfluff.vscode-sqlfluff"
     },
     "ai.mcp.enabled": true
 }
