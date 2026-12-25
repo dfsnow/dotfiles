@@ -357,7 +357,7 @@
   },
   "ai": {
     "enabled": true,
-    "webSearch": false,
+    "webSearch": true,
     "choices": true,
     "expandsReasoning": false,
     "usageMenuBar": false,
